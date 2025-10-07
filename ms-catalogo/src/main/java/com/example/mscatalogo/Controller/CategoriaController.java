@@ -20,8 +20,13 @@ public class CategoriaController {
     }
 
     @GetMapping("/{id}")
+<<<<<<< HEAD
     public Categoria buscarPorId(@PathVariable Integer id) {
         return categoriaService.buscarPorId(id).get();
+=======
+    public Optional<Categoria> buscarPorId(@PathVariable Integer id) {
+        return categoriaService.buscarPorId(id);
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
     }
 
     @PostMapping

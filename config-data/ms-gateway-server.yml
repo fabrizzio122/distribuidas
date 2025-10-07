@@ -4,11 +4,17 @@ server:
 eureka:
   client:
     serviceUrl:
+<<<<<<< HEAD
       #defaultZone: http://localhost:8090/eureka
       defaultZone: ${EUREKA_URI:http://localhost:8090/eureka}
   instance:
     #hostname: localhost
     instance-id: ${spring.application.name}:${spring.application.instance_id:${random.value}}
+=======
+      defaultZone: http://localhost:8090/eureka
+  instance:
+    hostname: localhost
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
 
 spring:
   application:

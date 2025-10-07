@@ -15,5 +15,8 @@ public class Producto {
     private Integer id;
     private String nombre;
     private String descripcion;
+<<<<<<< HEAD
     private Integer idCategoria;
+=======
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
 }

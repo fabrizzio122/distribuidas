@@ -26,6 +26,7 @@ eureka:
     serviceUrl:
       defaultZone: http://localhost:8090/eureka
   instance:
+<<<<<<< HEAD
     hostname: localhost
 
 resilience4j.circuitbreaker:
@@ -39,3 +40,6 @@ resilience4j.circuitbreaker:
       waitDurationInOpenState: 5s
       failureRateThreshold: 50
       eventConsumerBufferSize: 10
+=======
+    hostname: localhost
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7

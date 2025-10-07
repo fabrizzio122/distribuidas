@@ -63,6 +63,7 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+<<<<<<< HEAD
 
         <dependency>
             <groupId>org.springframework.cloud</groupId>
@@ -73,6 +74,8 @@
             <artifactId>spring-cloud-starter-circuitbreaker-resilience4j</artifactId>
         </dependency>
 
+=======
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
     </dependencies>
     <dependencyManagement>
         <dependencies>

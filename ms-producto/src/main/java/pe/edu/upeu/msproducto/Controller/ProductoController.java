@@ -4,9 +4,15 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import pe.edu.upeu.msproducto.Entity.Producto;
 import pe.edu.upeu.msproducto.Service.ProductoService;
+<<<<<<< HEAD
 import pe.edu.upeu.msproducto.dto.ProductoDto;
 
 import java.util.List;
+=======
+
+import java.util.List;
+import java.util.Optional;
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
 
 @RestController
 @RequestMapping("/producto")
@@ -20,7 +26,11 @@ public class ProductoController {
     }
 
     @GetMapping("/{id}")
+<<<<<<< HEAD
     public ProductoDto buscarPorId(@PathVariable Integer id) {
+=======
+    public Optional<Producto> buscarPorId(@PathVariable Integer id) {
+>>>>>>> 80ad551192e8dc673bb0fa29332ada36758575f7
         return productoService.buscarPorId(id);
     }
 
